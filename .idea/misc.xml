@@ -10,7 +10,14 @@
         <option value="$PROJECT_DIR$/config-ms/pom.xml" />
         <option value="$PROJECT_DIR$/commandes-ms/pom.xml" />
         <option value="$PROJECT_DIR$/getway-ms/pom.xml" />
+        <option value="$PROJECT_DIR$/GateWay/pom.xml" />
+        <option value="$PROJECT_DIR$/gateway/pom.xml" />
       </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/GateWay/pom.xml" />
+      </set>
     </option>
   </component>
   <component name="ProjectRootManager" version="2">
